@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Rede</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=3">
+</head>
+<body>
+    <main class="page">
+        <header class="topo">
+            <div>
+                <span class="versao">Novo dashboard</span>
+                <h1>Dashboard de Rede</h1>
+                <p>Ping real da maquina com simulacao de atraso, jitter e perda.</p>
+            </div>
+            <strong id="status" class="status">--</strong>
+        </header>
+
+        <section class="controles">
+            <label>
+                Host
+                <input id="host" type="text" value="8.8.8.8">
+            </label>
+
+            <label>
+                Atraso: <span id="valor-atraso">0 ms</span>
+                <input id="atraso" type="range" min="0" max="200" value="0">
+            </label>
+
+            <label>
+                Jitter: <span id="valor-jitter">0 ms</span>
+                <input id="jitter" type="range" min="0" max="80" value="0">
+            </label>
+
+            <label>
+                Perda: <span id="valor-perda">0%</span>
+                <input id="perda" type="range" min="0" max="30" value="0">
+            </label>
+        </section>
+
+        <section class="dashboard">
+            <section class="grafico-card">
+                <div class="legenda">
+                    <span><i class="azul"></i> Ping (ms)</span>
+                    <span><i class="amarelo"></i> Jitter (ms)</span>
+                    <span><i class="vermelho"></i> Perda (%)</span>
+                </div>
+                <canvas id="grafico" width="980" height="430"></canvas>
+            </section>
+
+            <aside class="lateral">
+                <article class="resumo">
+                    <span>Ping medio</span>
+                    <strong id="ping">-- ms</strong>
+                </article>
+                <article class="resumo">
+                    <span>Jitter</span>
+                    <strong id="jitter-atual">-- ms</strong>
+                </article>
+                <article class="resumo">
+                    <span>Perda</span>
+                    <strong id="perda-atual">--%</strong>
+                </article>
+
+                <section class="impacto">
+                    <h2>Impacto</h2>
+                    <div id="aplicacoes"></div>
+                </section>
+            </aside>
+        </section>
+
+        <p id="erro" class="erro"></p>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}?v=3"></script>
+</body>
+</html>
