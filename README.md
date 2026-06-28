@@ -25,7 +25,7 @@ Projeto acadêmico de Redes de Computadores usando Python, Flask, HTML, CSS e Ja
 
 ### Vídeo de Demonstração
 
-📹 [Assistir vídeo do projeto](assets/demonstracao-dashboard.mp4)
+📹 [Assistir vídeo do projeto via youtube] https://youtu.be/up2q02V3A3Y 
 
 ---
 
