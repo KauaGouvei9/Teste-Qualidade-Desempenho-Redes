@@ -115,6 +115,6 @@ Ela soma valores artificiais às métricas medidas para demonstrar, de forma did
 
 ## Licença
 
-Este projeto utiliza a licença MIT.
+Este projeto utiliza a licença MIT
 
 Consulte o arquivo `LICENSE`.
